@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    text-align: center;
+    padding: 25px 10px;
+    color: white;
+    background-image: linear-gradient(black,grey);
+}
+footer{
+      text-align: center;
+    padding: 25px 10px;
+      color: white;
+     background-color: black;
+}
+.empprofile
+{
+    width: 300px;
+    margin: 100px auto;
+    text-align: center;
+    box-shadow: 2px 2px 30px grey;
+    padding: 25px;
+    border-radius: 15px;
+}
+h2{
+    color: blue;
+    padding: 10px;
+}
+p{
+    padding: 5px;
+}
+a{
+    text-decoration: none;
+    color: green;
+    font-weight: 970;
+    padding: 12px 10px;
+}
+main{
+    min-height: 85vh;
+}
+img{
+    width: 60%;
+    border-radius: 50%;
+}
